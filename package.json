@@ -1,0 +1,30 @@
+{
+  "name": "@civicnorth/celluloid",
+  "version": "1.0.0",
+  "description": "Open-source AI agent skill and automated QA harness for building bespoke, cinematic, SEO-engineered, anti-AI-slop websites across desktop and mobile.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Civic North <https://civicnorthma.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/civicnorth/celluloid.git"
+  },
+  "scripts": {
+    "audit:slop": "node scripts/audit-anti-slop.mjs",
+    "audit:cinema": "node scripts/verify-cinema.mjs",
+    "audit:all": "node scripts/audit-anti-slop.mjs && node scripts/verify-cinema.mjs"
+  },
+  "keywords": [
+    "claude-skill",
+    "ai-agents",
+    "editorial-design",
+    "scroll-choreography",
+    "anti-ai-slop",
+    "technical-seo",
+    "responsive-web-design",
+    "civic-north"
+  ],
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
