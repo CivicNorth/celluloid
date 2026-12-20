@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title">
+  <title id="title">Pags Plumbing and Heating emblem</title>
+  <circle cx="48" cy="48" r="45" fill="#101114" stroke="#f5f4f1" stroke-width="3"/>
+  <circle cx="48" cy="48" r="39" fill="none" stroke="#299fe6" stroke-width="2"/>
+  <path d="M25 25 70 70M71 25 26 70" fill="none" stroke="#e3343c" stroke-width="10" stroke-linecap="round"/>
+  <path d="M25 25 70 70M71 25 26 70" fill="none" stroke="#121316" stroke-width="2"/>
+  <path d="M48 13c-2 8-11 13-11 21a11 11 0 0 0 22 0c0-5-3-9-6-12-1 5-4 6-5 7 1-7-1-11 0-16Z" fill="#e3343c" stroke="#299fe6" stroke-width="2"/>
+  <path d="M44 34c-2 4-2 7 1 9 2 2 6 1 7-2 1-2 0-5-2-7 0 3-2 4-3 5 0-2-1-4-3-5Z" fill="#f1a22b"/>
+  <path d="M20 22 14 16l2-7 8 1 5 6m42 45 6 6-2 7-8-1-5-6" fill="none" stroke="#f5f4f1" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</svg>

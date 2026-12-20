@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Pags Plumbing and Heating</title>
+  <desc id="description">Plumbing and heating service in Hampstead, New Hampshire, established in 2026.</desc>
+  <rect width="1200" height="630" fill="#101114"/>
+  <path d="M0 0h18v630H0z" fill="#e3343c"/>
+  <rect x="54" y="48" width="1092" height="534" fill="none" stroke="#f5f4f1" stroke-opacity=".62" stroke-width="2"/>
+  <rect x="64" y="58" width="1072" height="514" fill="none" stroke="#299fe6" stroke-opacity=".7"/>
+  <circle cx="600" cy="170" r="95" fill="none" stroke="#f5f4f1" stroke-width="5"/>
+  <circle cx="600" cy="170" r="82" fill="none" stroke="#299fe6" stroke-width="3"/>
+  <path d="M554 143 647 221M646 143l-93 78" fill="none" stroke="#e3343c" stroke-width="18" stroke-linecap="round"/>
+  <path d="M554 143 647 221M646 143l-93 78" fill="none" stroke="#aeb4bf" stroke-width="5" stroke-linecap="round"/>
+  <path d="M600 81c-5 17-22 28-22 45a22 22 0 0 0 44 0c0-10-6-18-12-24-2 10-8 13-10 15 2-14-2-23 0-36Z" fill="#e3343c" stroke="#299fe6" stroke-width="4"/>
+  <path d="M592 124c-4 8-3 13 2 17 4 3 10 1 12-4 2-4 0-9-4-13 0 6-4 8-6 10 0-4-2-7-4-10Z" fill="#f3a12e"/>
+  <text x="600" y="354" fill="#f5f4f1" font-family="Arial,sans-serif" font-size="76" font-weight="700" letter-spacing="3" text-anchor="middle">PAGS PLUMBING</text>
+  <path d="M275 378h650" stroke="#299fe6" stroke-width="4"/>
+  <text x="600" y="443" fill="#f5f4f1" font-family="Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="10" text-anchor="middle">&amp; HEATING</text>
+  <text x="600" y="513" fill="#d5d8de" font-family="Arial,sans-serif" font-size="21" letter-spacing="4" text-anchor="middle">EST. 2026 · HAMPSTEAD, NEW HAMPSHIRE</text>
+</svg>
