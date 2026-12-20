@@ -73,9 +73,14 @@ celluloid/
 │   ├── audit-anti-slop.mjs               # Static DOM/CSS/copy/SEO/asset linter
 │   └── verify-cinema.mjs                 # Desktop + Mobile 5-checkpoint visual & layout auditor
 └── starter/
-    ├── index.html                        # Clean-room reference architecture (Editorial Studio)
-    └── cinema.css                        # Production fluid-scale & scroll-driven CSS foundation
+    ├── index.html                        # Pags Plumbing and Heating company landing page
+    ├── plumbing.html                     # Hampstead-area plumbing service page
+    ├── heating.html                      # Hampstead-area heating service page
+    ├── cinema.css                        # Shared responsive brand system and layout
+    └── assets/                           # Brand emblem and self-hosted social preview artwork
 ```
+
+The starter pages use `YOUR-DOMAIN.com` in canonical URLs, social metadata, and structured data. Replace it with the live domain before launch.
 
 ---
 
